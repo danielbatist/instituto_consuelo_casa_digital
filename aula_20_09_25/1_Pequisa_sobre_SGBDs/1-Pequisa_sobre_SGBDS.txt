@@ -1,0 +1,77 @@
+1 - MySQL
+
+- Principais características: 
+    Bancos de dados open-source mais populares do mundo.
+    Muito utilizado em aplicações web, devido a sua simplicidade de uso e escalabilidade.
+    De acordo com seu desempenho, facilidade de uso e baixo custo do MySQL, tendo uma capacidade
+    de dimensionar o crescimento de forma confiavel de uma empresa o tornaram o banco de dados de 
+    codigo aberto mais popular do mundo.
+- Casos de uso típicos:
+    Muito utilizado em suas aplicações web e por starups.
+    E-commercers e vendas online.
+    Redes Sociais.
+- Vantagens e desvantagens:
+    Vantagens:
+        Gratuito e Open source.
+        Compativel com diversas liguagens e frameworks.
+        Economia e Escalabilidade.
+    Desvantagens:
+        Menor conformidade com o padrão SQL.
+        Menos robusto que alguns SGBDS em transações complexas.
+
+2 - Oracle
+
+- Principais características:
+    Conhecido por sua robustes e capacidade de lidar com grandes volumes de dados e para transações,
+    tendo funcionalides avançadas de segurança para recupeção de desastres.
+- Casos de uso típicos:
+    Muito utilizado em sistema de Bancos, telecomunicações e sistemas governamentais.
+- Vantagens e desvantagens:
+    Vantagens:
+        Altissima Confiabilidade.
+        Recursos Avançados de segurança.
+        Integração nativa ao PL/SQL
+    Desvantagens:
+        Alto custo de licença e manutenção.
+        Dependência forte do ecossistema Oracle.
+
+3 - SQL Server
+
+- Principais características:
+    Tem ampla integração com os produtos da Microsoft, como Azure, .NET.
+    Por ser de facil gerenciamente empresas de pequeno e médio porte costumam a adotar.
+    Possui sua propria linguagem como o T-SQL
+
+- Casos de uso típicos:
+    Empresas que ja utilizam ecossistema Microsoft.
+    Muitos sistemas empresarias de getão, como ERP, CRM.
+- Vantagens e desvantagens:
+    Vantagens:
+    Totalmente integradado com Windowns Server, .NET e Azure.
+    Performance com OLAP e BI.
+    Boa documentação da Microsoft.
+
+    Desvantagens:
+    Forte Dependência do ecossistema Microsoft.
+    Licenciamento mais caro para versão para empresas.
+
+4 - SQLite
+
+- Principais características:
+    Não é necessario configurações, é simplemente implementar a biblioteca.
+    Não precisa de um servidor, é so um arquivo .db
+    Implementado em C, ele é super leve.
+- Casos de uso típicos:
+    Aplicações Mobile
+    Prototipos rapidos para alguns teste.
+
+- Vantagens e desvantagens:
+    Vantagens:
+    Extremamente leve.
+    Totalmente Gratuito.
+    Não precisa de um servidor.
+
+    Desvantagens:
+    Pouco eficiente em alta concorrencia.
+    Não tem recursos avançados.
+    Não é ideal em grandes sistemas.
