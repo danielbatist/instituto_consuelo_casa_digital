@@ -1,1 +1,0 @@
-Resolver Atividade proposta em sala de aula.
